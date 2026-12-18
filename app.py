@@ -421,7 +421,7 @@ with tab_evaluation:
             np.abs(y - y_pred_full),
             np.abs(y - y_pred_reduced)
         ],
-        labels=[
+        tick_labels=[
             "Full Model",
             "SVD Model"
         ]
